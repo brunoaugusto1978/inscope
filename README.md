@@ -1,4 +1,4 @@
-# scoped-recon
+# inscope
 
 A safety-first toolkit for **authorized** web security testing: a scope-enforcing
 HTTP transport, a canonical scope model, and a set of confirmation-oriented
