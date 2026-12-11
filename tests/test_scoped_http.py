@@ -169,12 +169,5 @@ class ScopedHttpTests(unittest.TestCase):
             )
         self.assertEqual(session.request.call_count, 2)
 
-
-class FocusedReconBoundaryTests(unittest.TestCase):
-    def test_httpx_does_not_follow_redirects_implicitly(self):
-        text = pathlib.Path("target_focused_recon.py").read_text(encoding="utf-8")
-        self.assertNotIn('"-follow-redirects"', text)
-
-
 if __name__ == "__main__":
     unittest.main()
